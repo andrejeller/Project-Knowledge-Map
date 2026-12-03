@@ -1,0 +1,66 @@
+<svg viewBox="0 0 460 330" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="458" height="328" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <g transform="translate(439,22) rotate(20)" opacity="0.55">
+    <circle r="10" fill="none" stroke="#64748b" stroke-width="1.3"/>
+    <line x1="0" y1="-10" x2="0" y2="-13" stroke="#64748b" stroke-width="1.2"/>
+    <line x1="0" y1="10" x2="0" y2="13" stroke="#64748b" stroke-width="1.2"/>
+    <line x1="-10" y1="0" x2="-13" y2="0" stroke="#64748b" stroke-width="1.2"/>
+    <line x1="10" y1="0" x2="13" y2="0" stroke="#64748b" stroke-width="1.2"/>
+    <path d="M0,-8 L3,0 L0,0 Z" fill="#ef4444"/>
+    <path d="M0,-8 L-3,0 L0,0 Z" fill="#b91c1c"/>
+    <path d="M0,8 L3,0 L0,0 Z" fill="#cbd5e1"/>
+    <path d="M0,8 L-3,0 L0,0 Z" fill="#94a3b8"/>
+  </g>
+  <text x="230" y="28" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">O ciclo</text>
+
+  <!-- arrows between boxes -->
+  <line x1="150" y1="135" x2="168" y2="135" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="290" y1="135" x2="308" y2="135" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Setup -->
+  <rect x="30" y="60" width="120" height="150" rx="12" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+  <rect x="30" y="60" width="120" height="26" rx="12" fill="#0f766e"/>
+  <rect x="30" y="74" width="120" height="12" fill="#0f766e"/>
+  <text x="90" y="78" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">SETUP</text>
+  <g font-size="10.3" fill="#334155">
+    <text x="90" y="106" text-anchor="middle">sem .ai/map.md</text>
+    <text x="90" y="124" text-anchor="middle">ainda</text>
+    <text x="90" y="150" text-anchor="middle">mapeia módulos</text>
+    <text x="90" y="168" text-anchor="middle">a partir do código</text>
+    <text x="90" y="186" text-anchor="middle">real</text>
+  </g>
+
+  <!-- Consulta -->
+  <rect x="170" y="60" width="120" height="150" rx="12" fill="#ffffff" stroke="#4338ca" stroke-width="1.5"/>
+  <rect x="170" y="60" width="120" height="26" rx="12" fill="#4338ca"/>
+  <rect x="170" y="74" width="120" height="12" fill="#4338ca"/>
+  <text x="230" y="78" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">CONSULTA</text>
+  <g font-size="10.3" fill="#334155">
+    <text x="230" y="106" text-anchor="middle">antes de editar</text>
+    <text x="230" y="124" text-anchor="middle">algo mapeado</text>
+    <text x="230" y="150" text-anchor="middle">map.md → módulo</text>
+    <text x="230" y="168" text-anchor="middle">→ arquivo certo</text>
+  </g>
+
+  <!-- Manutenção -->
+  <rect x="310" y="60" width="120" height="150" rx="12" fill="#ffffff" stroke="#b45309" stroke-width="1.5"/>
+  <rect x="310" y="60" width="120" height="26" rx="12" fill="#b45309"/>
+  <rect x="310" y="74" width="120" height="12" fill="#b45309"/>
+  <text x="370" y="78" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">MANUTENÇÃO</text>
+  <g font-size="10.3" fill="#334155">
+    <text x="370" y="106" text-anchor="middle">depois de mudar</text>
+    <text x="370" y="124" text-anchor="middle">algo relevante</text>
+    <text x="370" y="150" text-anchor="middle">atualiza módulo +</text>
+    <text x="370" y="168" text-anchor="middle">dependências</text>
+  </g>
+
+  <!-- loop back -->
+  <path d="M 370 210 C 370 270 90 270 90 210" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+  <text x="230" y="298" text-anchor="middle" font-size="11" fill="#64748b" font-style="italic">recomeça sozinho na próxima tarefa</text>
+</svg>

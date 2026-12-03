@@ -1,0 +1,75 @@
+<svg viewBox="0 0 1000 420" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="998" height="418" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <g transform="translate(968,22) rotate(20)" opacity="0.55">
+    <circle r="10" fill="none" stroke="#64748b" stroke-width="1.3"/>
+    <line x1="0" y1="-10" x2="0" y2="-13" stroke="#64748b" stroke-width="1.2"/>
+    <line x1="0" y1="10" x2="0" y2="13" stroke="#64748b" stroke-width="1.2"/>
+    <line x1="-10" y1="0" x2="-13" y2="0" stroke="#64748b" stroke-width="1.2"/>
+    <line x1="10" y1="0" x2="13" y2="0" stroke="#64748b" stroke-width="1.2"/>
+    <path d="M0,-8 L3,0 L0,0 Z" fill="#ef4444"/>
+    <path d="M0,-8 L-3,0 L0,0 Z" fill="#b91c1c"/>
+    <path d="M0,8 L3,0 L0,0 Z" fill="#cbd5e1"/>
+    <path d="M0,8 L-3,0 L0,0 Z" fill="#94a3b8"/>
+  </g>
+  <text x="24" y="30" font-size="14" font-weight="700" fill="#1e293b">Fluxo completo, com a ramificação de módulo novo</text>
+
+  <!-- A -->
+  <rect x="20" y="150" width="150" height="70" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="95" y="180" text-anchor="middle" font-size="11.5" fill="#334155">projeto sem</text>
+  <text x="95" y="197" text-anchor="middle" font-size="11.5" fill="#334155">.ai/map.md</text>
+
+  <!-- A -> B -->
+  <line x1="170" y1="185" x2="206" y2="185" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow2)"/>
+  <text x="188" y="175" text-anchor="middle" font-size="9.5" fill="#64748b">1. Setup</text>
+
+  <!-- B -->
+  <rect x="210" y="150" width="160" height="70" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="290" y="180" text-anchor="middle" font-size="11.5" fill="#334155">.ai/map.md +</text>
+  <text x="290" y="197" text-anchor="middle" font-size="11.5" fill="#334155">modules criados</text>
+
+  <!-- B -> C -->
+  <line x1="370" y1="185" x2="406" y2="185" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow2)"/>
+  <text x="388" y="175" text-anchor="middle" font-size="9" fill="#64748b">2. Consulta</text>
+
+  <!-- C diamond -->
+  <polygon points="500,105 590,185 500,265 410,185" fill="#ffffff" stroke="#4338ca" stroke-width="1.8"/>
+  <text x="500" y="180" text-anchor="middle" font-size="10.5" fill="#334155">vai editar um</text>
+  <text x="500" y="196" text-anchor="middle" font-size="10.5" fill="#334155">módulo mapeado?</text>
+
+  <!-- C -> D (sim) -->
+  <path d="M575,150 C600,110 610,95 625,85" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow2)"/>
+  <text x="608" y="105" text-anchor="middle" font-size="9.5" fill="#64748b">sim</text>
+
+  <!-- D -->
+  <rect x="630" y="50" width="160" height="65" rx="10" fill="#ffffff" stroke="#4338ca" stroke-width="1.5"/>
+  <text x="710" y="78" text-anchor="middle" font-size="11" fill="#334155">lê só o módulo</text>
+  <text x="710" y="95" text-anchor="middle" font-size="11" fill="#334155">relevante</text>
+
+  <!-- D -> E -->
+  <line x1="790" y1="82" x2="816" y2="82" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow2)"/>
+  <text x="845" y="72" text-anchor="middle" font-size="9" fill="#64748b">3. Manutenção</text>
+
+  <!-- E -->
+  <rect x="820" y="50" width="160" height="70" rx="10" fill="#ffffff" stroke="#b45309" stroke-width="1.8"/>
+  <text x="900" y="78" text-anchor="middle" font-size="11" fill="#334155">atualiza módulo +</text>
+  <text x="900" y="95" text-anchor="middle" font-size="11" fill="#334155">tabela de deps</text>
+
+  <!-- C -> F (não) -->
+  <path d="M575,220 C600,255 610,270 625,280" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow2)"/>
+  <text x="640" y="250" text-anchor="middle" font-size="9" fill="#64748b">não, módulo novo</text>
+
+  <!-- F -->
+  <rect x="630" y="285" width="210" height="65" rx="10" fill="#ffffff" stroke="#b45309" stroke-width="1.5"/>
+  <text x="735" y="313" text-anchor="middle" font-size="11" fill="#334155">cria o módulo na</text>
+  <text x="735" y="330" text-anchor="middle" font-size="11" fill="#334155">próxima manutenção</text>
+
+  <!-- loop back E -> B (outer lane) and F -> B (inner lane) — straight lanes, never cross -->
+  <path d="M900,120 L900,392 L255,392 L255,222" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5 4" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+  <path d="M735,350 L735,378 L325,378 L325,222" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5 4" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+</svg>

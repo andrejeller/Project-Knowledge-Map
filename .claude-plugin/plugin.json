@@ -1,0 +1,18 @@
+{
+  "name": "project-knowledge-map",
+  "version": "1.0.0",
+  "description": "Cria e mantém um mapa leve da arquitetura do projeto (.ai/map.md + .ai/modules/*.md) para qualquer agente de código navegar projetos grandes sem carregar o código inteiro. Use ao começar num projeto sem esse mapa, ou sempre que uma tarefa mudar a interface pública ou as dependências de um módulo.",
+  "author": {
+    "name": "AJS (ALJS) — andrejeller",
+    "url": "https://github.com/andrejeller"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "skill",
+    "architecture",
+    "documentation",
+    "ai-agent",
+    "context-management"
+  ]
+}

@@ -1,0 +1,74 @@
+<svg viewBox="0 0 460 440" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect x="1" y="1" width="458" height="438" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <g transform="translate(439,22) rotate(20)" opacity="0.55">
+    <circle r="10" fill="none" stroke="#64748b" stroke-width="1.3"/>
+    <line x1="0" y1="-10" x2="0" y2="-13" stroke="#64748b" stroke-width="1.2"/>
+    <line x1="0" y1="10" x2="0" y2="13" stroke="#64748b" stroke-width="1.2"/>
+    <line x1="-10" y1="0" x2="-13" y2="0" stroke="#64748b" stroke-width="1.2"/>
+    <line x1="10" y1="0" x2="13" y2="0" stroke="#64748b" stroke-width="1.2"/>
+    <path d="M0,-8 L3,0 L0,0 Z" fill="#ef4444"/>
+    <path d="M0,-8 L-3,0 L0,0 Z" fill="#b91c1c"/>
+    <path d="M0,8 L3,0 L0,0 Z" fill="#cbd5e1"/>
+    <path d="M0,8 L-3,0 L0,0 Z" fill="#94a3b8"/>
+  </g>
+  <text x="230" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Anatomia de um módulo</text>
+
+  <!-- code card -->
+  <rect x="20" y="46" width="220" height="372" rx="10" fill="#1e2430"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="10.5">
+    <text x="32" y="68" fill="#93c5fd" font-weight="700"># auth</text>
+
+    <text x="32" y="94" fill="#38bdf8" font-weight="700">## Propósito</text>
+    <text x="32" y="112" fill="#cbd5e1">autenticação e sessão</text>
+
+    <text x="32" y="138" fill="#38bdf8" font-weight="700">## Arquivos</text>
+    <text x="32" y="156" fill="#cbd5e1">- auth/controller.ts</text>
+    <text x="32" y="172" fill="#cbd5e1">- auth/service.ts</text>
+
+    <text x="32" y="198" fill="#38bdf8" font-weight="700">## Interface pública</text>
+    <text x="32" y="216" fill="#cbd5e1">AuthService.login(...)</text>
+
+    <text x="32" y="242" fill="#38bdf8" font-weight="700">## Dependências</text>
+    <text x="32" y="260" fill="#cbd5e1">db, notifications</text>
+
+    <text x="32" y="286" fill="#38bdf8" font-weight="700">## Armadilhas</text>
+    <text x="32" y="304" fill="#cbd5e1">não mude o token sem</text>
+    <text x="32" y="320" fill="#cbd5e1">checar o middleware</text>
+
+    <text x="32" y="352" fill="#fbbf24" font-weight="700">Atualizado em: 2026-01-15</text>
+    <text x="32" y="370" fill="#fbbf24" font-weight="700">(commit: a1b2c3d)</text>
+  </g>
+
+  <!-- leader lines -->
+  <g stroke="#94a3b8" stroke-width="1.3">
+    <line x1="240" y1="64" x2="262" y2="64"/>
+    <line x1="240" y1="108" x2="262" y2="108"/>
+    <line x1="240" y1="152" x2="262" y2="152"/>
+    <line x1="240" y1="212" x2="262" y2="212"/>
+    <line x1="240" y1="256" x2="262" y2="256"/>
+    <line x1="240" y1="300" x2="262" y2="300"/>
+    <line x1="240" y1="348" x2="262" y2="348"/>
+  </g>
+  <g font-size="10.8" fill="#1e293b">
+    <text x="268" y="68" font-weight="700">nome do módulo</text>
+    <text x="268" y="81" fill="#64748b" font-size="9.5">= nome do arquivo</text>
+
+    <text x="268" y="112" font-weight="700">propósito</text>
+    <text x="268" y="125" fill="#64748b" font-size="9.5">2–3 frases do que faz</text>
+
+    <text x="268" y="156" font-weight="700">arquivos</text>
+    <text x="268" y="169" fill="#64748b" font-size="9.5">reais, nunca inventados</text>
+
+    <text x="268" y="216" font-weight="700">interface pública</text>
+    <text x="268" y="229" fill="#64748b" font-size="9.5">o que outros chamam</text>
+
+    <text x="268" y="260" font-weight="700">dependências</text>
+    <text x="268" y="273" fill="#64748b" font-size="9.5">módulos + bibliotecas</text>
+
+    <text x="268" y="304" font-weight="700">armadilha</text>
+    <text x="268" y="317" fill="#64748b" font-size="9.5">"não mexa sem checar X"</text>
+
+    <text x="268" y="352" font-weight="700">atualizado / commit</text>
+    <text x="268" y="365" fill="#64748b" font-size="9.5">sinal de que está velho</text>
+  </g>
+</svg>
